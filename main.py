@@ -4,6 +4,7 @@
 No router ritual, no fridge expedition: one shout across the
 street recruits every neighbour who has been silently refreshing
 the same dead page, and avoidance loses to shared suffering.
+The support group convenes before the router even blinks twice.
 """
 
 import os
@@ -57,7 +58,7 @@ def main():
     sentence = validate(SENTENCE)
     target = destination()
     target.write_text(sentence, encoding="utf-8")
-    print(f"support group convened: {len(sentence)}/{LIMIT} chars at {target}")
+    print(f"window network online: {len(sentence)}/{LIMIT} chars at {target}")
     return 0
 
 
